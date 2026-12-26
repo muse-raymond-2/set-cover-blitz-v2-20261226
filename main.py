@@ -153,7 +153,7 @@ def solve_one(u, raw_masks):
             lsb = mm & -mm
             elem_sets[lsb.bit_length() - 1].append(i)
             mm ^= lsb
-    co = [0] for _ in range(u)
+    co = [0] * u
     for e in range(u):
         c = 0
         for i in elem_sets[e]:
